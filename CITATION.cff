@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If authorized for release, cite this version together with the associated manuscript."
+title: "Validation-Gated Quality 4.0 Engineering for Chatbot Intent Detection: A Reproducible Six Sigma–DMAIC Study (code release candidate)"
+type: software
+version: 4.0.0
+authors:
+  - family-names: Hadi
+    given-names: Faris Sattar
+  - family-names: Abdul Wahab
+    given-names: Aeizaal Azman

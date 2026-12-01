@@ -1,0 +1,12 @@
+data/
+**/data/
+**/outputs/runs/
+**/outputs/drift/
+**/tokenizer/
+*.pt
+*.bin
+*.safetensors
+*.npz
+__pycache__/
+.venv/
+.env

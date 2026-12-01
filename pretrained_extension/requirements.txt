@@ -1,0 +1,10 @@
+transformers==4.51.3
+huggingface-hub==0.30.2
+safetensors>=0.5.3,<1
+sentencepiece>=0.2,<0.3
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+matplotlib==3.10.3
+joblib==1.5.1

@@ -1,0 +1,2 @@
+dataset,class_weight,C,validation_macro_f1,validation_accuracy,test_accuracy,test_macro_precision,test_macro_recall,test_macro_f1,predicted_test_classes
+atis,balanced,100,0.6226471594173966,0.902158273381295,0.911452184179457,0.6820169948171069,0.7033743022731603,0.6573636272600245,17

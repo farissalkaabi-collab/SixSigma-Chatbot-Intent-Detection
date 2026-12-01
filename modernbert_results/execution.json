@@ -1,0 +1,86 @@
+{
+  "status": "COMPLETE",
+  "model": "answerdotai/ModernBERT-base",
+  "revision": "fa3113d09d6dacfe5528708803dd92a62240237a",
+  "weight_hashes": {
+    "model.safetensors": "340ac08b74eef0d7bdec2d7981a6a3d4249bf0e6aab60634b72ad02c2b8023a9"
+  },
+  "split_hashes": {
+    "data/processed/atis/train.csv": {
+      "bytes": 291165,
+      "sha256": "e11728ad35c7746b1d83a2ed2117f998fec28cca73f44d733f5efb718217c9b0"
+    },
+    "data/processed/atis/validation.csv": {
+      "bytes": 50969,
+      "sha256": "8b6595d64a2e49b7056052b5ade3f4fa70579681fb991499a1a72f022810ff0e"
+    },
+    "data/processed/atis/test.csv": {
+      "bytes": 57135,
+      "sha256": "0789fa293cfeb8d8c81609d4fe56bcad6546ee074733cb9e856876337c9789c1"
+    },
+    "data/processed/snips/train.csv": {
+      "bytes": 785033,
+      "sha256": "2d4f2574aed96b93720cc0f92819eb33521f60f2605626be652864f8cd4bb3bb"
+    },
+    "data/processed/snips/validation.csv": {
+      "bytes": 42936,
+      "sha256": "23053f3d0ed68ba82f92a5cc72ef3ffd930f77f1eee8f0081599face3dc259e3"
+    },
+    "data/processed/snips/test.csv": {
+      "bytes": 43012,
+      "sha256": "79d30d9f4c7abd45276f4cf9405ae1475703aaa7625f391427993a24dc13dd95"
+    }
+  },
+  "seeds": [
+    13,
+    29,
+    47,
+    71,
+    89,
+    107,
+    131,
+    151,
+    173,
+    197
+  ],
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "torch": "2.15.0+cu132",
+  "transformers": "4.51.3",
+  "sklearn": "1.6.1",
+  "scipy": "1.15.3",
+  "numpy": "2.2.6",
+  "device": "cpu",
+  "platform": "Linux-6.18.38+-aarch64-with-glibc2.39",
+  "max_length": 128,
+  "head": "LogisticRegression(C=1, solver=lbfgs, max_iter=2000)",
+  "pooling": "attention-mask mean, L2-normalized",
+  "scope": "exploratory revision on reused governed partitions; frozen encoder, not full fine-tuning",
+  "records": 80,
+  "output_sha256": {
+    "atis_embeddings.npz": "3061634a42e1af98fbdcc15474ec38578f935924d302b1b494abdedd81e584d2",
+    "atis_13_predictions.npz": "0c09bc83fadf965b80360e0a34f018dd49262dd44d24bd84a3119d1fc85b262f",
+    "run_metrics.csv": "f9e1b70fce36b6f57a4eb747057490d2d95b82e1b3ab9775b64334afe013d80d",
+    "atis_29_predictions.npz": "1c739913f42e75f0e824452212828027754ebd9f5edb0ebe0aa3166f95ec2090",
+    "atis_47_predictions.npz": "7fa62d054b292fcd7ff80fb25c4c94d4b11d0f0bbfefe09643a4706d59cc61f2",
+    "atis_71_predictions.npz": "20a73484a5a29e4cae9262070dd6531d97dc48ce3beade0d9407e554e52c155f",
+    "atis_89_predictions.npz": "d3b68b352160205f2c84a607f9381604746bcdae2b0bc3d2e325a5083d110e85",
+    "atis_107_predictions.npz": "2ba25cc6e1817dbf07a0b81273eddf40b546fd91bf21a0ea5bb4cd2acaaca2dc",
+    "atis_131_predictions.npz": "c569b21ccdc9d2177ab540889e29f14c884b65ba6860c2adf0a33871c0bc0272",
+    "atis_151_predictions.npz": "866ff837e902e9b4167d55cdbe1e9e261c6c390ebaa4dfa15f745abaf85449cb",
+    "atis_173_predictions.npz": "06849fb562d9b3c0c9b7dfbad64a94e922905bebef38640d793497d7cba9e3df",
+    "atis_197_predictions.npz": "01f375c567759a06817316f78485f9b2c08a711c3cc9058ad6693fa113a528af",
+    "snips_embeddings.npz": "606db22e9e191f2c07a7caa3f03702b43a951ac53cf2cb6fb50a7eae65c9eb3b",
+    "snips_13_predictions.npz": "20a631eaaec8199c816b052da2791c85f6fad1c4260dcdadd8939ae624107a47",
+    "snips_29_predictions.npz": "e18cc21972fa9d2147e07065c4abae062a208ebc3d4a424fd7faf136527f472f",
+    "snips_47_predictions.npz": "c6bf0c98d7402098c3e24311c7a59aad83912bd5a86e8e5ad48d887be468c5c1",
+    "snips_71_predictions.npz": "5ebe5b956c0aca0a3c636062169ddff953265e10998928c69b19e23fffbee4bd",
+    "snips_89_predictions.npz": "7f3f20a37000a2eb2df93819bc3a338b78fc4c50c800fe216e00c20e1926a21b",
+    "snips_107_predictions.npz": "045d9b702f470d4f7db4df23f6b28ccea59681a3ab16757a7ec672503b8382f7",
+    "snips_131_predictions.npz": "19a16881367ae61ba0f370bee9ead7eaa698d029bdb8859ef8c971c806887aa6",
+    "snips_151_predictions.npz": "2715fd82b46d06ac851a7e704568318daecbda3ff35dbeceae450d2ced76aa0d",
+    "snips_173_predictions.npz": "8dbd7adccf840c797d908320960d4ed4e4054d0eae734f2f5b76ffd411de5043",
+    "snips_197_predictions.npz": "cd7547834662656205e0bbce9997a02b67fd847b071bed5738332ca09194f2c5",
+    "summary.csv": "cffece284c73958801ac16dc23639b02691dd0490eb31d113c480a723ece15f1",
+    "paired_comparisons.csv": "2fb0e202c0289fbba6b715a8081403de997a50f8ae3cb215ca571894c34b5070"
+  }
+}

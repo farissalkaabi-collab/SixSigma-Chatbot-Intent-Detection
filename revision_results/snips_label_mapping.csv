@@ -1,0 +1,8 @@
+dataset,label,id,train,validation,test
+snips,AddToPlaylist,0,1810,100,124
+snips,BookRestaurant,1,1876,100,92
+snips,GetWeather,2,1883,99,104
+snips,PlayMusic,3,1877,100,86
+snips,RateBook,4,1813,98,80
+snips,SearchCreativeWork,5,1844,100,107
+snips,SearchScreeningEvent,6,1717,97,106

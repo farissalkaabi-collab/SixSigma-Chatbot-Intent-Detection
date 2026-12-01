@@ -1,0 +1,69 @@
+{
+  "split_seed": 20260802,
+  "deduplication_priority": "test > validation > train",
+  "atis_unseen_test_examples_excluded": 3,
+  "atis_unseen_labels": [
+    "airline+flight",
+    "day_name"
+  ],
+  "raw_files": {
+    "atis_test.csv": {
+      "bytes": 144067,
+      "sha256": "afb28f1d3e92750ffcc6f322bce49f6f0e31f329a72e42a08e4f7ecb6c2d7446"
+    },
+    "atis_train.csv": {
+      "bytes": 850453,
+      "sha256": "dce481841689f2ad3a74295a9ab3685f0956dd58c0aebdb38ef79a2276193d11"
+    },
+    "snips_test_label.txt": {
+      "bytes": 10120,
+      "sha256": "37a26da3ad079bb41c42c85a3a8f827eb47efec4c5917ce5d08f4b2736e4f830"
+    },
+    "snips_test_text.txt": {
+      "bytes": 33121,
+      "sha256": "c1e341173fcea2951a8ca371956a6f81c76de87b9583c62eb87edd6158fa3a7c"
+    },
+    "snips_train_label.txt": {
+      "bytes": 184532,
+      "sha256": "bfd7df6cf9dd76c5da5d8b61bc85f90386197bdd3d7510c1d324c051537b962f"
+    },
+    "snips_train_text.txt": {
+      "bytes": 617079,
+      "sha256": "04ad1e3f2121d83c6478f9a4b17d2dbdc21d06d6127f73cb7af835ed733f9855"
+    },
+    "snips_valid_label.txt": {
+      "bytes": 9900,
+      "sha256": "9c1dd041216f647bcfca838aaf1a48eb5781e4404256d31ff07cd38a5436c52f"
+    },
+    "snips_valid_text.txt": {
+      "bytes": 33629,
+      "sha256": "64e0f6d8ad8aab3a3828164d7d53731a0993d3ca1aed437ceaca6d3d568d410e"
+    }
+  },
+  "processed_files": {
+    "data/processed/atis/train.csv": {
+      "bytes": 291165,
+      "sha256": "e11728ad35c7746b1d83a2ed2117f998fec28cca73f44d733f5efb718217c9b0"
+    },
+    "data/processed/atis/validation.csv": {
+      "bytes": 50969,
+      "sha256": "8b6595d64a2e49b7056052b5ade3f4fa70579681fb991499a1a72f022810ff0e"
+    },
+    "data/processed/atis/test.csv": {
+      "bytes": 57135,
+      "sha256": "0789fa293cfeb8d8c81609d4fe56bcad6546ee074733cb9e856876337c9789c1"
+    },
+    "data/processed/snips/train.csv": {
+      "bytes": 785033,
+      "sha256": "2d4f2574aed96b93720cc0f92819eb33521f60f2605626be652864f8cd4bb3bb"
+    },
+    "data/processed/snips/validation.csv": {
+      "bytes": 42936,
+      "sha256": "23053f3d0ed68ba82f92a5cc72ef3ffd930f77f1eee8f0081599face3dc259e3"
+    },
+    "data/processed/snips/test.csv": {
+      "bytes": 43012,
+      "sha256": "79d30d9f4c7abd45276f4cf9405ae1475703aaa7625f391427993a24dc13dd95"
+    }
+  }
+}

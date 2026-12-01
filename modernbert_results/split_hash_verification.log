@@ -1,0 +1,8 @@
+manifest_entries 6
+PASS data/processed/atis/train.csv e11728ad35c7746b1d83a2ed2117f998fec28cca73f44d733f5efb718217c9b0
+PASS data/processed/atis/validation.csv 8b6595d64a2e49b7056052b5ade3f4fa70579681fb991499a1a72f022810ff0e
+PASS data/processed/atis/test.csv 0789fa293cfeb8d8c81609d4fe56bcad6546ee074733cb9e856876337c9789c1
+PASS data/processed/snips/train.csv 2d4f2574aed96b93720cc0f92819eb33521f60f2605626be652864f8cd4bb3bb
+PASS data/processed/snips/validation.csv 23053f3d0ed68ba82f92a5cc72ef3ffd930f77f1eee8f0081599face3dc259e3
+PASS data/processed/snips/test.csv 79d30d9f4c7abd45276f4cf9405ae1475703aaa7625f391427993a24dc13dd95
+PASS: six governed split hashes verified
